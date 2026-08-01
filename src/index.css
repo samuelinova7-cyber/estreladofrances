@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+
+@theme {
+  --color-viking-blue: #004ca3;
+  --color-viking-gold: #d4a31a;
+  --color-viking-dark: #333333;
+  --color-viking-slate: #f4f4f4;
+  --color-viking-black: #1a1a1a;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+
