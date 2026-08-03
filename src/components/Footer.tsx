@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container mx-auto grid md:grid-cols-2 gap-8">
         <div>
           <h3 className="font-heading text-xl font-bold mb-4">Contato</h3>
-          <p className="font-body">WhatsApp: (44) 9 9927-4647</p>
+          <p className="font-body">WhatsApp: (41) 9 9800-9320</p>
           <a href="https://g.page/r/CXRfX4p6vMzCEAE/review" className="block text-viking-gold mt-2">Avalie-nos no Google</a>
         </div>
         <div>
