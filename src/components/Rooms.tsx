@@ -49,7 +49,7 @@ export default function Rooms() {
                 <MediaCarousel items={room.media as any} />
               </div>
               <a 
-                href={`https://wa.me/5541998009320?text=Olá!%20Gostaria%20de%20reservar%20o%20${room.title}`}
+                href={`https://wa.me/5544999274647?text=Olá!%20Gostaria%20de%20reservar%20o%20${room.title}`}
                 target="_blank"
                 className="inline-block bg-viking-blue text-white font-bold py-2 px-6 rounded-full hover:bg-viking-gold transition"
               >
